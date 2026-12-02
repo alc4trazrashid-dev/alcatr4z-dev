@@ -463,42 +463,42 @@ const nx=el=>{const f=el.dataset.fb;if(f&&!el.dataset.t&&el.getAttribute('src')!
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
 /* format: nama|harga(ribu)|kata kunci foto|deskripsi|FOTO|RATING  <- FOTO: ganti contoh.jpg dengan nama file fotomu. RATING: nilai bintang 0-5 (misal 4.7) */
-const A=`Bruschetta Tomat|45|bruschetta|Roti panggang renyah dengan tomat segar, basil, dan minyak zaitun.|contoh.jpg|4.3
-Caesar Salad|55|caesar,salad|Romaine segar, parmesan, crouton, dan saus caesar buatan sendiri.|contoh.jpg|4.5
-Sup Krim Jamur|48|mushroom,soup|Sup kental dari jamur champignon dan krim, harum thyme.|contoh.jpg|4.5
-Calamari Goreng|58|calamari|Cumi renyah berbalut tepung tipis, disajikan dengan saus tartar.|contoh.jpg|4.5
-Udang Tempura|62|shrimp,tempura|Udang pilihan digoreng ringan, dengan saus tentsuyu.|contoh.jpg|4.5
-Carpaccio Sapi|75|carpaccio|Irisan tipis daging sapi mentah, arugula, parmesan, dan lemon.|contoh.jpg|4.4
-Salad Caprese|52|caprese|Mozzarella, tomat, dan basil dengan balsamic reduction.|contoh.jpg|4.5
-Salmon Tartare|85|salmon,tartare|Salmon segar cincang dengan alpukat, jeruk, dan wijen.|contoh.jpg|4.9
-Gyoza Ayam|46|gyoza|Pangsit panggang isi ayam, jahe, dan daun bawang.|contoh.jpg|4.3
-Crab Cake|78|crabcake|Kue kepiting berisi daging kepiting asli, saus remoulade.|contoh.jpg|4.5
-Tuna Tataki|82|tuna,tataki|Tuna sear tipis, saus ponzu, dan bawang goreng.|contoh.jpg|4.5
-Dimsum Udang|48|dimsum|Dimsum kukus isi udang segar, disajikan hangat.|contoh.jpg|4.6`.split('\n');
-const M=`Wagyu Steak|325|wagyustek|Wagyu sear sempurna, kentang tumbuk, dan saus red wine.|contoh.jpg|4.9
-Grilled Salmon|165|grilled,salmon|Salmon panggang kulit renyah, asparagus, dan saus lemon butter.|contoh.jpg|4.7
-Spaghetti Carbonara|98|carbonara|Pasta dengan telur, pecorino, dan guanciale gurih.|contoh.jpg|4.8
-Risotto Jamur|110|risotto|Nasi arborio creamy dengan jamur porcini dan parmesan.|contoh.jpg|4.6
-Ayam Panggang Rosemary|92|roastchicken|Ayam panggang juicy beraroma rosemary dan bawang putih.|contoh.jpg|4.3
-Beef Rendang|115|rendang|Rendang sapi bumbu pekat yang dimasak berjam-jam.|contoh.jpg|4.8
-Duck Confit|185|duck|Paha bebek konfit renyah dengan kentang sauté.|contoh.jpg|4.4
-Lamb Chop|235|lambchop|Lamb chop panggang dengan saus mint dan sayur panggang.|contoh.jpg|4.6
-Seafood Paella|198|paella|Nasi saffron dengan udang, kerang, dan cumi.|contoh.jpg|4.4
-Pizza Margherita|88|pizza|Adonan tipis, saus tomat, mozzarella, dan basil.|contoh.jpg|4.8
-Ramen Tonkotsu|85|ramen|Kuah kaldu tulang ayam yang kaya rasa, mie kenyal, telur, dan irisan chashu.|contoh.jpg|4.7
-Burger Wagyu|128|burger|Patty wagyu, keju cheddar, bawang karamel, dan kentang goreng.|contoh.jpg|4.7`.split('\n');
-const D=`Espresso|25|espresso|Satu shot kopi pekat dengan crema tebal.|contoh.jpg|4.3
-Cappuccino|35|cappuccino|Espresso, susu panas, dan busa susu yang lembut.|contoh.jpg|4.6
-Caffe Latte|38|latte|Espresso dengan susu steamed yang creamy.|contoh.jpg|4.6
-Matcha Latte|42|matcha|Matcha Jepang dan susu, pahit manis seimbang.|contoh.jpg|4.6
-Teh Melati|25|jasmine,tea|Teh hijau melati yang ringan dan wangi.|contoh.jpg|4.3
-Lemonade|32|lemonade|Lemon segar dengan sirup gula dan daun mint.|contoh.jpg|4.4
-Mojito Mocktail|42|mojito|Mint, jeruk nipis, dan soda segar tanpa alkohol.|contoh.jpg|4.5
-Strawberry Smoothie|45|strawberry,smoothie|Stroberi segar diblender dengan yogurt.|contoh.jpg|4.3
-Jus Alpukat|38|avocado,juice|Alpukat mentega dengan susu coklat tipis.|contoh.jpg|4.3
-Affogato|48|affogato|Es krim vanila disiram espresso panas.|contoh.jpg|4.8
-Air Kelapa Muda|28|coconut,water|Kelapa muda segar langsung dari buahnya.|contoh.jpg|4.5
-Es Cendol Premium|34|cendol|Cendol, santan, dan gula aren dengan es serut.|contoh.jpg|4.4`.split('\n');
+const A=`Bruschetta Tomat|45|bruschetta|Roti panggang renyah dengan tomat segar, basil, dan minyak zaitun.|tomat.jpg|4.3
+Caesar Salad|55|caesar,salad|Romaine segar, parmesan, crouton, dan saus caesar buatan sendiri.|salad.jpg|4.5
+Sup Krim Jamur|48|mushroom,soup|Sup kental dari jamur champignon dan krim, harum thyme.|krim.jpg|4.5
+Calamari Goreng|58|calamari|Cumi renyah berbalut tepung tipis, disajikan dengan saus tartar.|calamari.jpg|4.5
+Udang Tempura|62|shrimp,tempura|Udang pilihan digoreng ringan, dengan saus tentsuyu.|tempura.jfif|4.5
+Carpaccio Sapi|75|carpaccio|Irisan tipis daging sapi mentah, arugula, parmesan, dan lemon.|carpaccio.jpg|4.4
+Salad Caprese|52|caprese|Mozzarella, tomat, dan basil dengan balsamic reduction.|caprese.jfif|4.5
+Salmon Tartare|85|salmon,tartare|Salmon segar cincang dengan alpukat, jeruk, dan wijen.|salmon.webp|4.9
+Gyoza Ayam|46|gyoza|Pangsit panggang isi ayam, jahe, dan daun bawang.|ayam.jpg|4.3
+Crab Cake|78|crabcake|Kue kepiting berisi daging kepiting asli, saus remoulade.|crab.jfif|4.5
+Tuna Tataki|82|tuna,tataki|Tuna sear tipis, saus ponzu, dan bawang goreng.|tuna.jpg|4.5
+Dimsum Udang|48|dimsum|Dimsum kukus isi udang segar, disajikan hangat.|dimsum.jfif|4.6`.split('\n');
+const M=`Wagyu Steak|325|wagyustek|Wagyu sear sempurna, kentang tumbuk, dan saus red wine.|steak.jxl|4.9
+Grilled Salmon|165|grilled,salmon|Salmon panggang kulit renyah, asparagus, dan saus lemon butter.|grilled.jfif|4.7
+Spaghetti Carbonara|98|carbonara|Pasta dengan telur, pecorino, dan guanciale gurih.|spaghetti.jpg|4.8
+Risotto Jamur|110|risotto|Nasi arborio creamy dengan jamur porcini dan parmesan.|jamur.jpg|4.6
+Ayam Panggang Rosemary|92|roastchicken|Ayam panggang juicy beraroma rosemary dan bawang putih.|panggang.jpg|4.3
+Beef Rendang|115|rendang|Rendang sapi bumbu pekat yang dimasak berjam-jam.|beef.jfif|4.8
+Duck Confit|185|duck|Paha bebek konfit renyah dengan kentang sauté.|duck.jfif|4.4
+Lamb Chop|235|lambchop|Lamb chop panggang dengan saus mint dan sayur panggang.|lamb.jpg|4.6
+Seafood Paella|198|paella|Nasi saffron dengan udang, kerang, dan cumi.|seafood.jpg|4.4
+Pizza Margherita|88|pizza|Adonan tipis, saus tomat, mozzarella, dan basil.|pizza.webp|4.8
+Ramen Tonkotsu|85|ramen|Kuah kaldu tulang ayam yang kaya rasa, mie kenyal, telur, dan irisan chashu.|ramen.jfif|4.7
+Burger Wagyu|128|burger|Patty wagyu, keju cheddar, bawang karamel, dan kentang goreng.|burger.jpg|4.7`.split('\n');
+const D=`Espresso|25|espresso|Satu shot kopi pekat dengan crema tebal.|espresso.jfif|4.3
+Cappuccino|35|cappuccino|Espresso, susu panas, dan busa susu yang lembut.|cappucino.jpg|4.6
+Caffe Latte|38|latte|Espresso dengan susu steamed yang creamy.|latte.webp|4.6
+Matcha Latte|42|matcha|Matcha Jepang dan susu, pahit manis seimbang.|matcha.webp|4.6
+Teh Melati|25|jasmine,tea|Teh hijau melati yang ringan dan wangi.|teh.webp|4.3
+Lemonade|32|lemonade|Lemon segar dengan sirup gula dan daun mint.|lemonade.webp|4.4
+Mojito Mocktail|42|mojito|Mint, jeruk nipis, dan soda segar tanpa alkohol.|mujito.jpg|4.5
+Strawberry Smoothie|45|strawberry,smoothie|Stroberi segar diblender dengan yogurt.|strawberry.jpg|4.3
+Jus Alpukat|38|avocado,juice|Alpukat mentega dengan susu coklat tipis.|alpukat.jpg|4.3
+Affogato|48|affogato|Es krim vanila disiram espresso panas.|affogato.jpg|4.8
+Air Kelapa Muda|28|coconut,water|Kelapa muda segar langsung dari buahnya.|kelapa.webp|4.5
+Es Cendol Premium|34|cendol|Cendol, santan, dan gula aren dengan es serut.|cendol.jpg|4.4`.split('\n');
 let id=0;const mk=c=>l=>{const[n,p,k,d,f,r]=l.split('|');return{id:++id,n,p:p*1000,k,d,f:(f||'').trim(),r:+r||0,c}};
 const MENU=[...A.map(mk('Appetizer')),...M.map(mk('Main Course')),...D.map(mk('Beverages'))];
 /* URUTAN "PALING SERING DIPESAN": daftar awal di bawah (paling laris di atas) bisa kamu ubah sesuai kenyataan.
